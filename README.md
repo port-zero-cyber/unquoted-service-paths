@@ -75,9 +75,47 @@ Each scanner script exports a `.csv` file to the user’s Desktop (or other loca
 
 ---
 
+## Cybersecurity Laboratory Demonstration
+
+The accompanying laboratory demonstration complements
+the detection, assessment, and remediation toolkit
+through practical cybersecurity education.
+
+### Laboratory Resources
+
+The laboratory directory contains:
+
+- Original PDF laboratory documentation
+- Laboratory environment setup and cleanup scripts
+- Original demonstration README
+- Original MIT license
+
+[View Laboratory Documentation](lab-demo/)
+
+### Authorized Use
+
+Laboratory materials are intended for cybersecurity
+education within isolated, controlled environments
+where testing is explicitly authorized.
+
+Review all scripts before execution. Laboratory scripts
+must not be used on production systems.
+
+### Repository Consolidation
+
+The laboratory materials were originally published in
+the standalone lab-demo-unquoted-service-paths repository.
+
+The original files are preserved within this repository
+to provide a centralized technical and educational resource.
+
+---
+
+
 ## Usage Instructions
 
 1. Open **PowerShell as Administrator**
 2. Run:
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\UnquotedServicePaths.ps1 (or similar .ps1 file)
+```
